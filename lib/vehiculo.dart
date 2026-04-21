@@ -79,6 +79,7 @@ class SistemaVehiculo{
       print('Peso: ${servicio.calcularRelacion(vehiculo)}');
       print('¿Es Moderno?: ${servicio.esModerno(vehiculo)}');
       print('¿Es Liviano?: ${servicio.esLiviano(vehiculo)}');
+      print('¿Es Liviano?: ${servicio.contar(vehiculo,4)}');
       print('*********************************************************');
     }
 
